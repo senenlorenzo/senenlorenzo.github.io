@@ -2,4 +2,4 @@
 
 Este proyecto muestra mis habilidades en desarrollo web front-end, con un diseño limpio y adaptable creado con HTML, CSS y JavaScript.
 
-https://senenlorenzo.github.io/portfolio/
+https://senenlorenzo.github.io/
